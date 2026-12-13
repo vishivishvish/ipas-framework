@@ -16,7 +16,7 @@ flows from framework to solution, never back.
 - `ipas_framework/ingestion/` — routes an incoming file (native PDF, scanned
   image, e-invoice XML/JSON) to the right extraction path.
 - `ipas_framework/extraction/` — turns a source file into a structured
-  `Invoice`, with a confidence score for routing low-confidence results to
+  `Invoice`, with the confidence score for routing low-confidence results to
   human review.
 - `ipas_framework/matching/` — 2-way and 3-way matching, milestone and bank
   guarantee validation. Every mismatch produces a reason (`ExceptionRecord`),
