@@ -18,8 +18,8 @@ flows from framework to solution, never back.
 - `ipas_framework/extraction/` — turns a source file into a structured
   `Invoice`, with the confidence score for routing low-confidence results to
   human review.
-- `ipas_framework/matching/` — 2-way and 3-way matching, milestone and bank
-  guarantee validation. Every mismatch produces a reason (`ExceptionRecord`),
+- `ipas_framework/matching/` — 2-way and 3-way matching, milestone and bank-guarantee
+  validation. Every mismatch produces a reason (`ExceptionRecord`),
   never a bare rejection.
 - `ipas_framework/rules/` — declarative, per-entity business rules and
   tolerances, so a multi-entity rollout doesn't require a code change per
